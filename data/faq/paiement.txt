@@ -1,0 +1,11 @@
+Q: Quels moyens de paiement acceptez-vous ?
+R: Carte bancaire (CB, Visa, Mastercard), PayPal, Apple Pay.
+
+Q: Le paiement est-il sécurisé ?
+R: Oui, 100 % sécurisé via Stripe. Aucune donnée stockée.
+
+Q: Puis-je payer en plusieurs fois ?
+R: Oui ! 3x sans frais dès 150 € avec Alma.
+
+Q: Y a-t-il des codes promo ?
+R: Oui ! Inscris-toi à la newsletter pour recevoir -10 % sur ta 1ère commande.
